@@ -8,7 +8,8 @@ verified.
 - **In scope:** Implementation of a five-stage MIPS pipeline that combines the individual pipeline stages into one integrated design. The processor supports instruction fetching, decoding, execution, memory access, and register writeback. Pipeline registers transfer instruction data and control signals between stages.
 - **Out of scope:** Advanced pipeline optimizations such as branch prediction, instruction/data caching, speculative execution, and complete handling of all possible data and control hazards.
 - **Assumptions:** The processor uses a standard five-stage MIPS architecture: IF, ID, EX, MEM and WB. Instructions execute in a sequential pipeline. Pipeline stages communicate through intermediate pipeline registers. Register values and instruction memory are initialized before simulation. Register values and instruction memory are initialized before simulation. The processor operates using the clock and reset signals defined in the implementation.
-- **Limitations:** [Known limitations or simplified behaviors]
+- **Limitations:** Data dependencies may require NOP instructions or stalls to maintain correct execution. Load-use hazards require additional hazard detection and handling. Branch and other control hazards are not fully optimized.
+  
 ## Requirements
 | Requirement | Description | Verification Method |
 |---|---|---|
@@ -18,11 +19,13 @@ inspection] |
 inspection] |
 | REQ-03 | [The design shall ...] | [Test case, waveform, calculation, or
 inspection] |
+
 ## Architecture
 ### Timing or Behavioral Summary
 Save diagrams in the repository's `images/` folder. Use relative paths so they
 display on GitHub.
 ![Timing Diagram](images/[timing-diagram-filename].png)
+
 ## Implementation
 ### Source Code
 | File | Description |
@@ -34,6 +37,7 @@ display on GitHub.
 - [Explain one important design decision.]
 - [Identify any parameterization, reusable module, or interface convention.]
 - [Document any deliberate simplification made for this lab.]
+  
 ## Verification
 ### Verification Strategy
 The design is verified using **[simulation, formal checks, hardware testing, or
@@ -53,6 +57,7 @@ The testbench source is available [*here*](LINK_TO_TESTBENCH_CODE).
 | TC-01 — [Name] | [Expected behavior] | [Observed behavior] | Pass / Fail |
 | TC-02 — [Name] | [Expected behavior] | [Observed behavior] | Pass / Fail |
 | TC-03 — [Name] | [Expected behavior] | [Observed behavior] | Pass / Fail |
+
 ## Reproduction Instructions
 ### Tools and Versions
 - **Simulator / synthesis tool:** [Name and version]
@@ -69,6 +74,7 @@ Expected output:
 ```text
 [Paste a short representative output or result here.]
 ```
+
 ## Repository Organization
 ```text
 .
@@ -79,6 +85,7 @@ Expected output:
 ├── [source-files]
 └── [testbench-files]
 ```
+
 ## Known Issues and Future Improvements
 - [Document any known issue, unverified behavior, or technical debt.]
 - [Describe a realistic improve
