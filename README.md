@@ -26,10 +26,18 @@ display on GitHub.
 ## Implementation
 ### Source Code
 | File | Description |
+| File | Description |
 |---|---|
-| [`[module].v`](LINK_TO_IMPLEMENTATION_CODE) | [Primary implementation module] |
-| [`[component].v`](LINK_TO_COMPONENT_CODE) | [Supporting component] |
-| [`[testbench].v`](LINK_TO_TESTBENCH_CODE) | [Verification testbench] |
+| [`mips_pipeline.v`](src/mips_pipeline.v) | Connects all five stages of the MIPS pipeline |
+| [`fetch.v`](src/fetch/fetch.v) | Reads instructions and updates the PC |
+| [`decode.v`](src/decode/decode.v) | Decodes instructions and reads register values. Here, our forwarding is addressed |
+| [`execute.v`](src/execute/execute.v) | Performs ALU operations and calculates branch addresses |
+| [`memory.v`](src/memory_writeback/memory.v) | Handles memory access and branch decisions |
+| [`data_memory.v`](src/memory_writeback/data_memory.v) | Stores data and handles memory reads and writes |
+| [`writeback.v`](src/memory_writeback/writeback.v) | Selects the result to write back to the register file |
+| [`mips_pipeline_tb.v`](tb/mips_pipeline_tb.v) | Testbench for the complete MIPS pipeline |
+| [`instr.mem`](data/instr.mem) | Contains the instructions used in simulation |
+| [`data.mem`](data/data.mem) | Contains the initial data memory values |
 ### Implementation Notes
 - [Explain one important design decision.]
 - [Identify any parameterization, reusable module, or interface convention.]
