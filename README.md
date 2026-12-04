@@ -5,10 +5,9 @@ Keep this README focused on what the design does, how it is used, and how it was
 verified.
 -->
 ## Design Scope and Assumptions
-- **In scope:** [What this lab implements]
-- **Out of scope:** [What this lab intentionally does not implement]
-- **Assumptions:** [Clock frequency, reset behavior, data width, memory model, or
-other assumptions]
+- **In scope:** Implementation of a five-stage MIPS pipeline that combines the individual pipeline stages into one integrated design. The processor supports instruction fetching, decoding, execution, memory access, and register writeback. Pipeline registers transfer instruction data and control signals between stages.
+- **Out of scope:** Advanced pipeline optimizations such as branch prediction, instruction/data caching, speculative execution, and complete handling of all possible data and control hazards.
+- **Assumptions:** The processor uses a standard five-stage MIPS architecture: IF, ID, EX, MEM and WB. Instructions execute in a sequential pipeline. Pipeline stages communicate through intermediate pipeline registers. Register values and instruction memory are initialized before simulation. Register values and instruction memory are initialized before simulation. The processor operates using the clock and reset signals defined in the implementation.
 - **Limitations:** [Known limitations or simplified behaviors]
 ## Requirements
 | Requirement | Description | Verification Method |
