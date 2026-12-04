@@ -13,12 +13,9 @@ verified.
 ## Requirements
 | Requirement | Description | Verification Method |
 |---|---|---|
-| REQ-01 | [The design shall ...] | [Test case, waveform, calculation, or
-inspection] |
-| REQ-02 | [The design shall ...] | [Test case, waveform, calculation, or
-inspection] |
-| REQ-03 | [The design shall ...] | [Test case, waveform, calculation, or
-inspection] |
+| REQ-01 | Continue to implement requirements from original full pipeline | waveform |
+| REQ-02 | Implement forwarding to optimise the system| waveform |
+
 
 ## Architecture
 ### Timing or Behavioral Summary
