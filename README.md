@@ -30,8 +30,8 @@ display on GitHub.
 |---|---|
 | [`mips_pipeline.v`](src/mips_pipeline.v) | Connects all five stages of the MIPS pipeline |
 | [`fetch.v`](src/fetch/fetch.v) | Reads instructions and updates the PC |
-| [`decode.v`](src/decode/decode.v) | Decodes instructions and reads register values. Here, our forwarding is addressed |
-| [`execute.v`](src/execute/execute.v) | Performs ALU operations and calculates branch addresses |
+| [`decode.v`](src/decode/decode.v) | Decodes instructions and reads register values |
+| [`execute.v`](src/execute/execute.v) | Performs ALU operations and calculates branch addresses. Here, our forwarding is addressed |
 | [`memory.v`](src/memory_writeback/memory.v) | Handles memory access and branch decisions |
 | [`data_memory.v`](src/memory_writeback/data_memory.v) | Stores data and handles memory reads and writes |
 | [`writeback.v`](src/memory_writeback/writeback.v) | Selects the result to write back to the register file |
