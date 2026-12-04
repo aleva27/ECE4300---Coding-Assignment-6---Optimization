@@ -19,8 +19,6 @@ verified.
 
 ## Architecture
 ### Timing or Behavioral Summary
-Save diagrams in the repository's `images/` folder. Use relative paths so they
-display on GitHub.
 ![Timing Diagram](images/fullPipeline.png)
 
 ## Implementation
