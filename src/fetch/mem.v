@@ -21,27 +21,22 @@ module mem(
         for (i = 0; i < 64; i = i + 1)
             mem[i] = 32'h00000000;
         //END NEW
-        // Addresses are increased by 4 bytes since MIPS instructions are 32 bits (4 bytes)
-        // 32 bits of Hex value: ########
-        mem[0] = 32'hA00000AA;  // A00000AA
-        mem[4] = 32'h10000011;  // 10000011
-        mem[8] = 32'h20000022;  // 20000022
-        mem[12] = 32'h30000033; // 30000033
-        mem[16] = 32'h40000044; // 40000044
-        mem[20] = 32'h50000055; // 50000055
-        mem[24] = 32'h60000066; // 60000066
-        mem[28] = 32'h70000077; // 70000077
-        mem[32] = 32'h80000088; // 80000088
-        mem[36] = 32'h90000099; // 90000099
+        // The PC is byte-addressed, while this array stores one instruction
+        // per entry.  Therefore PC 0, 4, 8, ... map to entries 0, 1, 2, ... .
+        $readmemb("../data/instr.mem", mem);
     
     end
+
+    // CHANGED: the PC counts in bytes (0, 4, 8, 12 ...) but each memory slot is one
+    // whole 4-byte word, so we drop the bottom 2 bits: addr >> 2 = word number.
+    // PC = 0  -> mem[0],  PC = 4 -> mem[1],  PC = 8 -> mem[2] ...
 
     always @(*) begin // Combinational Logic that outputs the instruction at the specified address
         //ORIGINAL
         //instr_out = mem[addr]; // instruction output is the value stored in the memory array at that address
         //NEW to accomodate yk
-        if (addr < 64) instr_out = mem[addr];
-        else instr_out = 32'h00000000;
+        if (addr[31:2] < 64) instr_out = mem[addr[31:2]];
+        else instr_out = 32'h80000000;
         //END NEW
     end
 
