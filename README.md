@@ -80,7 +80,7 @@ Expected output:
 │   ├── data.mem
 │   └── instr.mem
 ├── images/
-│   └── MIPS_Pipeline.png
+│   └── fullPipeline.png
 ├── src/
 │   ├── decode/
 │   │   ├── control.v
@@ -95,6 +95,8 @@ Expected output:
 │   │   ├── bottom_mux.v
 │   │   ├── ex_mem.v
 │   │   ├── execute.v
+│   │   ├── forwarding_mux.v
+│   │   ├── forwarding_unit.v
 │   │   └── top_mux.v
 │   ├── fetch/
 │   │   ├── adder.v
