@@ -46,12 +46,11 @@ verified.
   
 ## Verification
 ### Verification Strategy
-The design is verified using **[simulation]**.
+The design is verified using **simulation**.
 Verification covers:
-- [Normal operating case]
-- [Boundary or maximum-value case]
-- [Reset or initialization case]
-- [Invalid, stalled, or exceptional case, if applicable]
+- Normal operating case for our full MIPS pipeline
+- 3 special test cases for verifying our data forwarding
+- Specifically 'Add' dependency chains
 ### Testbench and Waveform
 Save screenshots and waveform images in the repository's `images/` folder.
 ![Testbench or waveform](images/[testbench-screenshot-filename].png)
@@ -59,16 +58,14 @@ The testbench source is available [*here*](LINK_TO_TESTBENCH_CODE).
 ### Results
 | Test Case | Expected Result | Observed Result | Status |
 |---|---|---|---|
-| TC-01 — [Name] | [Expected behavior] | [Observed behavior] | Pass / Fail |
-| TC-02 — [Name] | [Expected behavior] | [Observed behavior] | Pass / Fail |
-| TC-03 — [Name] | [Expected behavior] | [Observed behavior] | Pass / Fail |
+| TC-01 — [Back-to-Back ALU Data-Hazard] | [Results immediately used without waiting for WB] | [forward_a/forwarded_rdata1 match ex_mem_alu_result] | Pass |
 
 ## Reproduction Instructions
 ### Tools and Versions
-- **Simulator / synthesis tool:** [AMD Vivado/VS Code]
-- **Language / standard:** [Verilog/SystemVerilog version]
-- **Operating system:** [Windows]
-- **Additional dependencies:** [N/A]
+- **Simulator / synthesis tool:** AMD Vivado/VS Code
+- **Language / standard:** Verilog/SystemVerilog
+- **Operating system:** Windows
+- **Additional dependencies:** N/A
 ### Build and Run
 ```bash
 # Replace these commands with the commands required for this lab.
