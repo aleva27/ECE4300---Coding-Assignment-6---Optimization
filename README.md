@@ -36,6 +36,9 @@ verified.
 | [`mips_pipeline_tb.v`](tb/mips_pipeline_tb.v) | Testbench for the complete MIPS pipeline |
 | [`instr.mem`](data/instr.mem) | Contains the instructions used in simulation |
 | [`data.mem`](data/data.mem) | Contains the initial data memory values |
+| [`forwarding_unit.v`](src/execute/forwarding_unit.v) | Controls forwarding paths into the execute-stage ALU |
+| [`forwarding_mux.v`](src/execute/forwarding_mux.v) | Selects the correct value for one ALU input |
+
 ### Implementation Notes
 - [Explain one important design decision.]
 - [Identify any parameterization, reusable module, or interface convention.]
