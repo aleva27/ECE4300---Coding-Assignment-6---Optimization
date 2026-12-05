@@ -5,16 +5,16 @@ Keep this README focused on what the design does, how it is used, and how it was
 verified.
 -->
 ## Design Scope and Assumptions
-- **In scope:** Implementation of a five-stage MIPS pipeline that combines the individual pipeline stages into one integrated design. The processor supports instruction fetching, decoding, execution, memory access, and register writeback. Pipeline registers transfer instruction data and control signals between stages.
+- **In scope:** Implementation and further optimization of a five-stage MIPS pipeline that combines the individual pipeline stages into one integrated design. Data forwarding control unit is added to the existing MIPS pipeline.
 - **Out of scope:** Advanced pipeline optimizations such as branch prediction, instruction/data caching, speculative execution, and complete handling of all possible data and control hazards.
-- **Assumptions:** The processor uses a standard five-stage MIPS architecture: IF, ID, EX, MEM and WB. Instructions execute in a sequential pipeline. Pipeline stages communicate through intermediate pipeline registers. Register values and instruction memory are initialized before simulation. Register values and instruction memory are initialized before simulation. The processor operates using the clock and reset signals defined in the implementation.
-- **Limitations:** Data dependencies may require NOP instructions or stalls to maintain correct execution. Load-use hazards require additional hazard detection and handling. Branch and other control hazards are not fully optimized.
+- **Assumptions:** The processor uses a standard five-stage MIPS architecture: IF, ID, EX, MEM and WB. Instructions execute in a sequential pipeline. Pipeline stages communicate through intermediate pipeline registers. Register values and instruction memory are initialized before simulation. Register values and instruction memory are initialized before simulation. The processor operates using the clock and reset signals defined in the implementation. Data forwarding modules exist before the Execute stage in order to forward data directly to ALU.
+- **Limitations:** Current implementation does not handle load-use hazards, branch instructions are not fully supported, and only supports the five stage MIPS pipeline that we defined.
   
 ## Requirements
 | Requirement | Description | Verification Method |
 |---|---|---|
 | REQ-01 | Continue to implement requirements from original full pipeline | waveform |
-| REQ-02 | Implement forwarding to optimise the system| waveform |
+| REQ-02 | Implement data forwarding to optimize the system| waveform |
 
 
 ## Architecture
@@ -41,14 +41,12 @@ verified.
 | [`forwarding_mux.v`](src/execute/forwarding_mux.v) | Selects the correct value for one ALU input |
 
 ### Implementation Notes
-- [Explain one important design decision.]
-- [Identify any parameterization, reusable module, or interface convention.]
-- [Document any deliberate simplification made for this lab.]
+- We chose to implement data forwarding in an attempt to reduce wasted clock cycles with NOPs.
+- We focus only on ALU to ALU dependencies.
   
 ## Verification
 ### Verification Strategy
-The design is verified using **[simulation, formal checks, hardware testing, or
-another method]**.
+The design is verified using **[simulation]**.
 Verification covers:
 - [Normal operating case]
 - [Boundary or maximum-value case]
