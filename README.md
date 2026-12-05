@@ -68,13 +68,57 @@ The testbench source is available [*here*](LINK_TO_TESTBENCH_CODE).
 - **Additional dependencies:** N/A
 ### Build and Run
 ```bash
-# Replace these commands with the commands required for this lab.
-[compile-command]
-[run-command]
+[cmd] C:\iverilog\bin\iverilog.exe -o
+c:\ece4300CodingAssignment5-20261204T095438Z-1-001\.run-verilog\mips_pipeline_tb-39ce9a0c\simulation.vvp 
 ```
 Expected output:
 ```text
-[Paste a short representative output or result here.]
+From Data Memory (data.mem):
+	DMEM[0] = 0
+	DMEM[1] = 1
+	DMEM[2] = 2
+	DMEM[3] = 3
+	DMEM[4] = 4
+	DMEM[5] = 5
+VCD info: dumpfile mips_pipeline.vcd opened for output.
+cyc  1 | PC=  0 IF/ID=80000000 | ALU=0 | WB: we=0 $0 <= 0 | $1=0 $2=0 $3=0
+cyc  2 | PC=  4 IF/ID=8c010001 | ALU=0 | WB: we=0 $0 <= 0 | $1=0 $2=0 $3=0
+cyc  3 | PC=  8 IF/ID=8c020002 | ALU=1 | WB: we=0 $0 <= 0 | $1=0 $2=0 $3=0
+cyc  4 | PC= 12 IF/ID=8c030003 | ALU=2 | WB: we=0 $0 <= 0 | $1=0 $2=0 $3=0
+cyc  5 | PC= 16 IF/ID=80000000 | ALU=3 | WB: we=1 $1 <= 1 | $1=0 $2=0 $3=0
+cyc  6 | PC= 20 IF/ID=80000000 | ALU=0 | WB: we=1 $2 <= 2 | $1=1 $2=0 $3=0
+cyc  7 | PC= 24 IF/ID=00220820 | ALU=0 | WB: we=1 $3 <= 3 | $1=1 $2=2 $3=0
+cyc  8 | PC= 28 IF/ID=80000000 | ALU=3 | WB: we=0 $0 <= 0 | $1=1 $2=2 $3=3
+cyc  9 | PC= 32 IF/ID=80000000 | ALU=0 | WB: we=0 $0 <= 0 | $1=1 $2=2 $3=3
+cyc 10 | PC= 36 IF/ID=80000000 | ALU=0 | WB: we=1 $1 <= 3 | $1=1 $2=2 $3=3
+cyc 11 | PC= 40 IF/ID=00230820 | ALU=0 | WB: we=0 $0 <= 0 | $1=3 $2=2 $3=3
+cyc 12 | PC= 44 IF/ID=80000000 | ALU=6 | WB: we=0 $0 <= 0 | $1=3 $2=2 $3=3
+cyc 13 | PC= 48 IF/ID=80000000 | ALU=0 | WB: we=0 $0 <= 0 | $1=3 $2=2 $3=3
+cyc 14 | PC= 52 IF/ID=80000000 | ALU=0 | WB: we=1 $1 <= 6 | $1=3 $2=2 $3=3
+cyc 15 | PC= 56 IF/ID=00210820 | ALU=0 | WB: we=0 $0 <= 0 | $1=6 $2=2 $3=3
+cyc 16 | PC= 60 IF/ID=80000000 | ALU=12 | WB: we=0 $0 <= 0 | $1=6 $2=2 $3=3
+cyc 17 | PC= 64 IF/ID=80000000 | ALU=0 | WB: we=0 $0 <= 0 | $1=6 $2=2 $3=3
+cyc 18 | PC= 68 IF/ID=80000000 | ALU=0 | WB: we=1 $1 <= 12 | $1=6 $2=2 $3=3
+cyc 19 | PC= 72 IF/ID=80000000 | ALU=0 | WB: we=0 $0 <= 0 | $1=12 $2=2 $3=3
+cyc 20 | PC= 76 IF/ID=00200820 | ALU=0 | WB: we=0 $0 <= 0 | $1=12 $2=2 $3=3
+cyc 21 | PC= 80 IF/ID=80000000 | ALU=12 | WB: we=0 $0 <= 0 | $1=12 $2=2 $3=3
+cyc 22 | PC= 84 IF/ID=80000000 | ALU=0 | WB: we=0 $0 <= 0 | $1=12 $2=2 $3=3
+cyc 23 | PC= 88 IF/ID=80000000 | ALU=0 | WB: we=1 $1 <= 12 | $1=12 $2=2 $3=3
+cyc 24 | PC= 92 IF/ID=80000000 | ALU=0 | WB: we=0 $0 <= 0 | $1=12 $2=2 $3=3
+cyc 25 | PC= 96 IF/ID=80000000 | ALU=0 | WB: we=0 $0 <= 0 | $1=12 $2=2 $3=3
+cyc 26 | PC=100 IF/ID=00222020 | ALU=0 | WB: we=0 $0 <= 0 | $1=12 $2=2 $3=3
+cyc 27 | PC=104 IF/ID=00832820 | ALU=14 | WB: we=0 $0 <= 0 | $1=12 $2=2 $3=3
+cyc 28 | PC=108 IF/ID=00a13020 | ALU=17 | WB: we=0 $0 <= 0 | $1=12 $2=2 $3=3
+cyc 29 | PC=112 IF/ID=80000000 | ALU=29 | WB: we=1 $4 <= 14 | $1=12 $2=2 $3=3
+cyc 30 | PC=116 IF/ID=80000000 | ALU=0 | WB: we=1 $5 <= 17 | $1=12 $2=2 $3=3
+
+Final register file (non-zero registers):
+	$1 = 12
+	$2 = 2
+	$3 = 3
+	$4 = 14
+	$5 = 17
+	$6 = 29
 ```
 
 ## Repository Organization
