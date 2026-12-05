@@ -66,10 +66,10 @@ The testbench source is available [*here*](LINK_TO_TESTBENCH_CODE).
 
 ## Reproduction Instructions
 ### Tools and Versions
-- **Simulator / synthesis tool:** [Name and version]
+- **Simulator / synthesis tool:** [AMD Vivado/VS Code]
 - **Language / standard:** [Verilog/SystemVerilog version]
-- **Operating system:** [macOS, Windows, Linux, or other]
-- **Additional dependencies:** [List any required tools or libraries]
+- **Operating system:** [Windows]
+- **Additional dependencies:** [N/A]
 ### Build and Run
 ```bash
 # Replace these commands with the commands required for this lab.
