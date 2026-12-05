@@ -126,5 +126,5 @@ Expected output:
 ```
 
 ## Known Issues and Future Improvements
-- [Document any known issue, unverified behavior, or technical debt.]
-- [Describe a realistic improve
+- No known issues at this time, although we have only screened for specific test cases.
+- We plan to incorporate more test cases beyond the 3 instructions we added to instr.mem.
