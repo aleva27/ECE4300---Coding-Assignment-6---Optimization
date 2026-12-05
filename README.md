@@ -19,8 +19,9 @@ verified.
 
 ## Architecture
 ### Timing or Behavioral Summary
-![Visual Diagram](images/fullPipeline.png)
-![Timing Diagram](images/Optimization-FullPipeline.png)
+![Data Forwarding Diagram](images/DataForwardingDiagram.png)
+![MIPS Diagram](images/fullPipeline.png)
+![MIPS Timing Diagram](images/Optimization-FullPipeline.png)
 
 ## Implementation
 ### Source Code
