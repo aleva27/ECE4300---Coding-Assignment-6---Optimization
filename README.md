@@ -19,7 +19,7 @@ verified.
 
 ## Architecture
 ### Timing or Behavioral Summary
-![Data Forwarding Waveform](images/optimizationWaveform.png)
+![Data Forwarding Waveform](images/forwardingWaveform.png)
 ![Timing Diagram](images/fullPipeline.png)
 
 ## Implementation
