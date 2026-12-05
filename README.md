@@ -19,7 +19,6 @@ verified.
 
 ## Architecture
 ### Timing or Behavioral Summary
-![Data Forwarding Waveform](images/ForwardingWaveform.png)
 ![Timing Diagram](images/fullPipeline.png)
 
 ## Implementation
@@ -53,8 +52,8 @@ Verification covers:
 - Specifically 'Add' dependency chains
 ### Testbench and Waveform
 Save screenshots and waveform images in the repository's `images/` folder.
-![Testbench or waveform](images/[testbench-screenshot-filename].png)
-The testbench source is available [*here*](LINK_TO_TESTBENCH_CODE).
+![Testbench or waveform](images/ForwardingWaveform.png)
+The testbench source is available [*here*](tb/mips_pipeline_tb.v).
 ### Results
 | Test Case | Expected Result | Observed Result | Status |
 |---|---|---|---|
