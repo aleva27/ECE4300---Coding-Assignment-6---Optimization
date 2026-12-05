@@ -19,7 +19,8 @@ verified.
 
 ## Architecture
 ### Timing or Behavioral Summary
-![Timing Diagram](images/fullPipeline.png)
+![Visual Diagram](images/fullPipeline.png)
+![Timing Diagram](images/Optimization-FullPipeline.png)
 
 ## Implementation
 ### Source Code
