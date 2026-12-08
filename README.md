@@ -21,7 +21,6 @@ verified.
 ### Visual Diagrams & MIPS Timing Diagram
 ![Data Forwarding Diagram](images/DataForwardingDiagram.png)
 ![MIPS Diagram](images/fullPipeline.png)
-![MIPS Timing Diagram](images/OptimizedTB.png)
 
 ## Implementation
 ### Source Code
@@ -54,7 +53,7 @@ Verification covers:
 - Specifically 'Add' dependency chains
 ### Testbench and Waveform
 Save screenshots and waveform images in the repository's `images/` folder.
-![Testbench or waveform](images/ForwardingWaveform.png)
+![Testbench or waveform](images/OptimizedTB.png)
 The testbench source is available [*here*](tb/mips_pipeline_tb.v).
 ### Results
 | Test Case | Expected Result | Observed Result | Status |
