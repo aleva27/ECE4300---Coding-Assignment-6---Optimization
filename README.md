@@ -21,7 +21,7 @@ verified.
 ### Visual Diagrams & MIPS Timing Diagram
 ![Data Forwarding Diagram](images/DataForwardingDiagram.png)
 ![MIPS Diagram](images/fullPipeline.png)
-![MIPS Timing Diagram](images/Optimization-FullPipeline.png)
+![MIPS Timing Diagram](images/OptimizedTB.png)
 
 ## Implementation
 ### Source Code
